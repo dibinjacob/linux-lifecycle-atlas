@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux Lifecycle Atlas</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="catalog.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top"><strong><svg viewBox="0 0 36 36" width="34" aria-hidden="true"><path fill="#7c63ff" d="M1 11 18 2l17 9-17 9z"/><path fill="none" stroke="#ac9cff" stroke-width="4" d="m3 18 15 8 15-8M3 25l15 8 15-8"/></svg>Lifecycle Atlas</strong>
+<nav><button id="explore" class="on">Explorer</button><button id="fleet">Fleet (0)</button><button id="sources">Sources</button></nav>
+<button id="theme" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap">
+<section class="hero"><div><small>ENTERPRISE LINUX</small><h1>Release explorer</h1><p id="subtitle"></p></div><button id="export">↓ &nbsp; Export CSV</button></section>
+<div id="cards"></div>
+<section class="panel">
+<div class="tools"><input id="query" type="search" placeholder="Search releases, e.g. 15 SP7" aria-label="Search releases">
+<select id="status" aria-label="Lifecycle status"><option value="">All statuses</option><option>Supported</option><option>Ending soon</option><option>Ended</option></select>
+<label><input type="checkbox" id="history"> Include ended</label><span id="count" aria-live="polite"></span></div>
+<div class="scroll"><table><thead><tr><th>Release</th><th>Status</th><th>Released</th><th>Support window</th><th><button id="sort">Support ends ↕</button></th><th>Fleet</th></tr></thead><tbody></tbody></table></div>
+<p id="empty" hidden>No matching releases. Check filters or add a release from Explorer.</p></section>
+<footer>Standard lifecycle dates · Ending soon = 365 days or less · Select a release for extended coverage and upgrade planning.</footer>
+</main>
+<dialog><form method="dialog"><button aria-label="Close">×</button></form><article></article></dialog>
+</body></html>
